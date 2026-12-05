@@ -39,3 +39,4 @@ date,run_id,run_attempt,workflow,trigger,status,stage,started_at,ended_at,durati
 20261201,46749741768,1,arxiv_daily_full,schedule,failed,fetch,2026-12-01T22:16:18+00:00,2026-12-01T22:23:19+00:00,421,0,0,,,0,0,0,0,0,0,0,0,false,false,arXiv API 请求多次失败: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.IR+AND+submittedDate%3A%5B20261130102011+TO+20261201222011%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
 20261203,47021370555,1,arxiv_daily_full,schedule,success,completed,2026-12-03T02:39:06+00:00,2026-12-03T02:44:15+00:00,309,167,13,54,100,161,0,161,0,0,0,0,0,true,true,
 20261204,47267257655,1,arxiv_daily_full,schedule,success,completed,2026-12-04T04:32:18+00:00,2026-12-04T04:38:32+00:00,374,215,15,100,100,210,0,210,0,0,0,0,0,true,true,
+20261205,47518553429,1,arxiv_daily_full,schedule,success,completed,2026-12-05T12:14:32+00:00,2026-12-05T12:15:34+00:00,62,0,0,0,0,0,0,0,0,0,0,0,0,false,true,
