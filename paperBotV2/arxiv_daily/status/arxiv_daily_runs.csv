@@ -40,3 +40,4 @@ date,run_id,run_attempt,workflow,trigger,status,stage,started_at,ended_at,durati
 20261203,47021370555,1,arxiv_daily_full,schedule,success,completed,2026-12-03T02:39:06+00:00,2026-12-03T02:44:15+00:00,309,167,13,54,100,161,0,161,0,0,0,0,0,true,true,
 20261204,47267257655,1,arxiv_daily_full,schedule,success,completed,2026-12-04T04:32:18+00:00,2026-12-04T04:38:32+00:00,374,215,15,100,100,210,0,210,0,0,0,0,0,true,true,
 20261205,47518553429,1,arxiv_daily_full,schedule,success,completed,2026-12-05T12:14:32+00:00,2026-12-05T12:15:34+00:00,62,0,0,0,0,0,0,0,0,0,0,0,0,false,true,
+20261206,47647879227,1,arxiv_daily_full,schedule,success,completed,2026-12-06T12:12:08+00:00,2026-12-06T12:13:20+00:00,72,0,0,0,0,0,0,0,0,0,0,0,0,false,true,
